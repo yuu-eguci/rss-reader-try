@@ -1,8 +1,11 @@
-
 *~
 .DS_Store
 __pycache__/
-html/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
 
-# これは最後に書かないとダメ。
-!.gitkeep
+# Output of `rss-reader-try`
+html/
+my_rss.sqlite3
